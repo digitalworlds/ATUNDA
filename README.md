@@ -17,7 +17,7 @@ Dataset visual inspector: https://digitalworlds.github.io/atunda-motion-player/
 
 Phase 1 dataset:
 
-Diego Carrascosa, Tristan Pank, Qudus Onikeku, Mas'ud Onikeku, Jeremy Frusco, Osubi Craig, Angelos Barmpoutis. "Atunda: A Novel Afrogenic Dance Video Database for AI-Driven Movement Classification". Journal on Computing and Cultural Heritage (under review).
+Diego Carrascosa, Tristan Pank, Qudus Onikeku, Mas'ud Onikeku, Jeremy Frusco, Osubi Craig, Angelos Barmpoutis. "Atunda: A Novel Afrogenic Dance Video Database for AI-Driven Movement Classification". Frontiers In Computer Science, Multimodal Annotation for Intangible Cultural Heritage: Embodied Knowledge and Technology (under review).
 
 Phase 2 dataset:
 
