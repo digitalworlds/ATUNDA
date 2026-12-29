@@ -4,10 +4,10 @@ This dataset contains motion data sequences extracted from the [Atunda videos](h
 
 | Phase    | Videos   | Moves |
 |----------|----------|----------|
-| Phase 1  | 397 | 13  |
+| Phase 1  | 395 | 13  |
 | Phase 2  | 567  | 36  |
 | Phase 3  | In progress  | In progress  |
-| Total    | 964      | 49       |
+| Total    | 962      | 49       |
 
 It currently includes 964 move sequences covering 49 distinct dance moves from African and African Diaspora performative culture.
 
