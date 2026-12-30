@@ -46,9 +46,11 @@ somewhere else.
 python retrain_corrected.py        # Models 1-17 and the classical baselines
 python unseen_dancers.py           # Model 9 and Random Forest on unseen dancers
 python clip_length_frame_rate.py   # clip length and frame rate on the same videos
+python temporal_models.py          # the network of the paper (TCN) compared with LSTM and GRU
 ```
 
-Run `retrain_corrected.py` first, because the other two use its folds and settings. Add `--test` to any
+Run `retrain_corrected.py` first, because the others use its folds and settings. `temporal_models.py` also
+uses the results of `unseen_dancers.py`. Add `--test` to any
 command for a short check. If a run stops, start it again with the same command and it continues.
 The output is written to `k_folds_models/outputs/`.
 
@@ -75,6 +77,7 @@ No trained models are included; the commands above train them.
 | `results/classical_baselines.csv` | Scores of the classical baselines |
 | `results/unseen_dancers_*.csv` | Scores and predictions for familiar and unseen dancers |
 | `results/clip_length_frame_rate_*.csv` | Scores and predictions for each clip length and frame rate |
+| `results/temporal_models_*.csv` | Scores and predictions of the TCN, LSTM, and GRU |
 | `dancers_by_video.csv` | Coded dancers (D1-D17) in each video, from left to right |
 | `frame_rates.csv` | Frame rate of each video (30 or 60 fps) |
 
