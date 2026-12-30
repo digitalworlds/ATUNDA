@@ -16,11 +16,8 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.svm import LinearSVC, SVC
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-NOTEBOOKS_ROOT = SCRIPT_DIR.parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
-if str(NOTEBOOKS_ROOT) not in sys.path:
-    sys.path.insert(0, str(NOTEBOOKS_ROOT))
 
 import run_experiments as rex
 from helpers.helper_functions import get_clips_np_v

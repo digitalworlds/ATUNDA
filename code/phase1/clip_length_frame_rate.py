@@ -101,8 +101,8 @@ def train_model(cfg, videos, version, frames, train, stop, test, epochs, seed, d
     rex.set_seed(seed)
     cfg = {**cfg, "frames": frames, "stride": frames // 4}
     name = cfg["model"]
-    mod = importlib.import_module(f"upose.k_folds_models.{name}.{name}_torch")
-    prep = importlib.import_module(f"upose.k_folds_models.{name}.{name}_prep_data_torch")
+    mod = importlib.import_module(f"k_folds_models.{name}.{name}_torch")
+    prep = importlib.import_module(f"k_folds_models.{name}.{name}_prep_data_torch")
     model = rex.get_model(mod, len({v["y"] for v in videos}), cfg)[0].to(device)
 
     other = VERSIONS[1 - VERSIONS.index(version)]

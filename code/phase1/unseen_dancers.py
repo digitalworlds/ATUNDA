@@ -122,8 +122,8 @@ def train_model9(cfg, videos, train, stop, test, epochs, seed, device):
     torch = rex.torch
     rex.set_seed(seed)
     name = cfg["model"]
-    mod = importlib.import_module(f"upose.k_folds_models.{name}.{name}_torch")
-    prep = importlib.import_module(f"upose.k_folds_models.{name}.{name}_prep_data_torch")
+    mod = importlib.import_module(f"k_folds_models.{name}.{name}_torch")
+    prep = importlib.import_module(f"k_folds_models.{name}.{name}_prep_data_torch")
     model = rex.get_model(mod, len({v["y"] for v in videos}), cfg)[0].to(device)
 
     def pick(indices):

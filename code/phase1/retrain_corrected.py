@@ -24,7 +24,7 @@ import run_classical_baselines as baselines
 import run_experiments as rex
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parent / "data"
+DATA = HERE / "data"
 RESULTS = HERE / "k_folds_models" / "outputs"     # ignored by git, like the old results
 FILES = {"pose_npzs": DATA / "all_videos_pose_trimmed.npz",
          "fmpose3d_npzs": DATA / "fmpose3d_corrected_trimmed.npz",

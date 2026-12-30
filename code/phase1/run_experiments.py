@@ -31,9 +31,8 @@ from sklearn.model_selection import StratifiedKFold
 from sklearn.preprocessing import LabelEncoder
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-NOTEBOOKS_ROOT = SCRIPT_DIR.parent
-if str(NOTEBOOKS_ROOT) not in sys.path:
-    sys.path.insert(0, str(NOTEBOOKS_ROOT))
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
 
 from helpers.helper_functions import build_landmark_type
 
@@ -684,8 +683,8 @@ def train_or_load(cfg, run_settings, data, labels, landmark_type, batch_count, o
     train_cfg = {**cfg, **run_settings}
     train_cfg["force_retrain"] = bool(cfg.get("force_retrain", False) or run_settings.get("force_retrain", False))
 
-    mod = importlib.import_module(f"upose.k_folds_models.{model_name}.{model_name}_torch")
-    data_prep = importlib.import_module(f"upose.k_folds_models.{model_name}.{model_name}_prep_data_torch")
+    mod = importlib.import_module(f"k_folds_models.{model_name}.{model_name}_torch")
+    data_prep = importlib.import_module(f"k_folds_models.{model_name}.{model_name}_prep_data_torch")
 
     all_videos, all_labels = [], []
     for idx, cls_videos in enumerate(data):
