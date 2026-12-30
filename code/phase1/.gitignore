@@ -1,0 +1,4 @@
+__pycache__/
+data/
+upose/k_folds_models/outputs/
+upose/k_folds_models/experiment_outputs/

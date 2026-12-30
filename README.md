@@ -5,9 +5,9 @@ This dataset contains motion data sequences extracted from the [Atunda videos](h
 | Phase    | Videos   | Moves |
 |----------|----------|----------|
 | Phase 1  | 395 | 13  |
-| Phase 2  | 567  | 36  |
+| Phase 2  | 569  | 36  |
 | Phase 3  | In progress  | In progress  |
-| Total    | 962      | 49       |
+| Total    | 964      | 49       |
 
 It currently includes 964 move sequences covering 49 distinct dance moves from African and African Diaspora performative culture.
 
@@ -32,14 +32,23 @@ In progress.
 
 ## Dataset Structure
 
-Each subfolder under `data/` is organized into phases and internally into method-specific directories such as `fmpose3d`, `mediapipe`, and `sam-body4d`, with each containing the corresponding estimated motion sequences.
+The data are organized into phases.
+
+- **Phase 1** has one folder per video, with the motion sequences estimated by `mediapipe`, `fmpose3d`, and `sam4d`. The format is described in [data/phase1/README.md](data/phase1/README.md).
+- **Phase 2** has one folder per method (`fmpose3d`, `mediapipe`, and `sam-body4d`), with each containing the corresponding estimated motion sequences.
+
+The Phase 1 sequences were corrected in December 2026. The previous version is available under the tag `phase1-before-correction`.
 
 ```text
 data/
 ├── phase1/
-│   ├── fmpose3d/
-│   ├── mediapipe/
-│   ├── sam-body4d/
+│   ├── videos.csv
+│   ├── obloblo/
+│   │   ├── 2025/
+│   │   │   ├── fmpose3d/pose.json
+│   │   │   ├── mediapipe/pose.json
+│   │   │   └── sam4d/pose.json
+│   │   └── ...
 │   └── ...
 ├── phase2/
 │   ├── fmpose3d/
@@ -48,6 +57,12 @@ data/
 │   └── ...
 └── ...
 ```
+
+------------------------------------------------------------------------
+
+## Code and experiments
+
+To train the models and repeat the experiments of the Phase 1 paper, follow the instructions in [code/phase1/README.md](code/phase1/README.md).
 
 ------------------------------------------------------------------------
 

@@ -1,0 +1,9 @@
+# Python 3.12.3. The paper used the versions given here.
+torch==2.10.0
+numpy==1.26.4
+scipy==1.16.1
+scikit-learn==1.7.1
+joblib
+matplotlib
+seaborn
+networkx

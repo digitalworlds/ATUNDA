@@ -1,0 +1,227 @@
+{
+  "_npz_options": {
+    "pose_npzs": [
+      "../data/all_videos_pose.npz",
+      "../data/all_videos_pose_2.npz"
+    ],
+    "fmpose3d_npzs": [
+      "../data/fmpose3d.npz",
+      "../data/fmpose3d_2.npz"
+    ],
+    "sam4d_npzs": [
+      "../data/sam4d_original.npz"
+    ]
+  },
+  "base_config": {
+    "name": "",
+    "model": "model1",
+    "pose_source": "mediapipe",
+    "pose_npzs": ["../data/all_videos_pose.npz"],
+    "upose_npzs": [],
+    "fmpose3d_npzs": ["../data/fmpose3d.npz"],
+    "sam4d_npzs": ["../data/sam4d_original.npz"],
+    "landmark_space": "world",
+    "positions": true,
+    "angles": false,
+    "angle_type": "euler",
+    "body_angles": false,
+    "body_angle_dims": "xyz",
+    "velocity": false,
+    "acceleration": false,
+    "augmentation": false,
+    "oversampling": true,
+    "stride": 8,
+    "make_embedding_figures": true,
+    "frames": 32
+  },
+  "experiments": [
+    {
+      "name": "Model 1",
+      "pose_source": "mediapipe",
+      "landmark_space": "normalized",
+      "positions": true,
+      "body_angles": false,
+      "velocity": false,
+      "acceleration": false,
+      "augmentation": false,
+      "frames": 32
+    },
+    {
+      "name": "Model 2",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": false,
+      "velocity": false,
+      "acceleration": false,
+      "augmentation": false,
+      "frames": 32
+    },
+    {
+      "name": "Model 3",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": false,
+      "acceleration": false,
+      "augmentation": false,
+      "frames": 32
+    },
+    {
+      "name": "Model 4",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": false,
+      "augmentation": false,
+      "frames": 32
+    },
+    {
+      "name": "Model 5",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": false,
+      "frames": 32
+    },
+    {
+      "name": "Model 6",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 32
+    },
+    {
+      "name": "Model 7",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 64,
+      "stride": 16
+    },
+    {
+      "name": "Model 8",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 96,
+      "stride": 24
+    },
+    {
+      "name": "Model 9",
+      "pose_source": "mediapipe",
+      "landmark_space": "world",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 128,
+      "stride": 32
+    },
+    {
+      "name": "Model 10",
+      "pose_source": "fmpose3d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 32
+    },
+    {
+      "name": "Model 11",
+      "pose_source": "fmpose3d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 64,
+      "stride": 16
+    },
+    {
+      "name": "Model 12",
+      "pose_source": "fmpose3d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 96,
+      "stride": 24
+    },
+    {
+      "name": "Model 13",
+      "pose_source": "fmpose3d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 128,
+      "stride": 32
+    },
+    {
+      "name": "Model 14",
+      "pose_source": "sam4d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 32
+    },
+    {
+      "name": "Model 15",
+      "pose_source": "sam4d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 64,
+      "stride": 16
+    },
+    {
+      "name": "Model 16",
+      "pose_source": "sam4d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 96,
+      "stride": 24
+    },
+    {
+      "name": "Model 17",
+      "pose_source": "sam4d",
+      "positions": true,
+      "body_angles": true,
+      "velocity": true,
+      "acceleration": true,
+      "augmentation": true,
+      "frames": 128,
+      "stride": 32
+    }
+  ]
+}

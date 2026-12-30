@@ -1,0 +1,19 @@
+              precision    recall  f1-score   support
+
+     Akwaaba       1.00      0.99      0.99        75
+      Alanta       0.94      1.00      0.97        46
+       Bante       1.00      0.75      0.86        12
+   Chocobodi       0.98      0.97      0.98       310
+      Etighi       0.95      0.98      0.97       143
+       Gbeku       0.95      0.97      0.96        63
+       Gwara       1.00      0.92      0.96       121
+       Jazzé       0.96      1.00      0.98       328
+     Obloblo       0.99      1.00      1.00       198
+     Omo Iya       0.98      0.96      0.97        47
+       Shooo       0.96      0.96      0.96        52
+         Swo       1.00      1.00      1.00        59
+     Wakanco       1.00      0.98      0.99        45
+
+    accuracy                           0.98      1499
+   macro avg       0.98      0.96      0.97      1499
+weighted avg       0.98      0.98      0.98      1499

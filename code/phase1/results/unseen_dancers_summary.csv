@@ -1,0 +1,5 @@
+method,split,video_accuracy,video_macro_f1,clip_accuracy,clip_macro_f1,video_accuracy_sd,video_macro_f1_sd,clip_accuracy_sd,clip_macro_f1_sd
+Model 9,familiar,97.2881,96.9447,96.7521,96.4153,0.8969,0.7946,0.756,0.9431
+Model 9,unseen,90.6215,89.6859,89.3333,88.5647,1.2834,1.4672,1.281,1.8091
+Random Forest,familiar,95.3672,94.182,95.2137,94.0644,0.3914,0.4692,0.5162,0.2979
+Random Forest,unseen,86.1017,86.6091,89.1624,87.5401,0.339,0.2593,0.5263,0.9154
