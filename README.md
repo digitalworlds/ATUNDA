@@ -37,7 +37,7 @@ The data are organized into phases.
 - **Phase 1** has one folder per video, with the motion sequences estimated by `mediapipe`, `fmpose3d`, and `sam4d`. The format is described in [data/phase1/README.md](data/phase1/README.md).
 - **Phase 2** has one folder per method (`fmpose3d`, `mediapipe`, and `sam-body4d`), with each containing the corresponding estimated motion sequences.
 
-The Phase 1 sequences were corrected in December 2026. The previous version is available under the tag `phase1-before-correction`.
+The Phase 1 sequences were corrected in December 2026.
 
 ```text
 data/
